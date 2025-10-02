@@ -50,14 +50,6 @@ operations = {
     "/": divide,
 }
 
-🚀 Run the Program
-
-Clone this repository and run the program:
-
-git clone https://github.com/your-username/recursive-calculator.git
-cd recursive-calculator
-python calculator.py
-
 📌 Example
 What is the first number?: 10
 +
