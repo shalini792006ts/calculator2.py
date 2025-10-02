@@ -1,0 +1,85 @@
+A simple interactive calculator written in Python. It performs basic arithmetic operations and lets you continue with the previous result or restart fresh using recursion.
+
+✨ Features
+
+➕ Addition
+
+➖ Subtraction
+
+✖️ Multiplication
+
+➗ Division
+
+Continue calculations with previous results
+
+Restart anytime with a fresh number
+
+🛠 How It Works
+
+Enter the first number.
+
+Choose an operation (+, -, *, /).
+
+Enter the next number.
+
+Get the result (e.g., 5 * 3 = 15).
+
+Decide:
+
+y → Continue with the result
+
+n → Start a new calculation (program restarts with recursion)
+
+📂 Code Snippet
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    return a / b
+
+operations = {
+    "+": add,
+    "-": subtract,
+    "*": multiply,
+    "/": divide,
+}
+
+🚀 Run the Program
+
+Clone this repository and run the program:
+
+git clone https://github.com/your-username/recursive-calculator.git
+cd recursive-calculator
+python calculator.py
+
+📌 Example
+What is the first number?: 10
++
+-
+*
+/
+Pick an operation: *
+What is the next number?: 5
+10 * 5 = 50
+Type 'y' to continue calculating with 50, or type 'n' to start a new calculation: y
++
+-
+*
+/
+Pick an operation: +
+What is the next number?: 2
+50 + 2 = 52
+
+🎯 Future Improvements
+
+Add modulus (%) and power (^) operations
+
+Handle invalid inputs gracefully
+
+Better screen clear instead of printing \n * 20
